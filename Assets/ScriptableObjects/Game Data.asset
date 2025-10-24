@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb04f809c802a49e58d0aa48562c86cc, type: 3}
+  m_Name: Game Data
+  m_EditorClassIdentifier: 
+  GameTimeLimit: 100
+  AddSpeedRate: 1.3
+  AddHpRate: 1.3
+  AddDrawPointRate: 1.5
+  HealRate: 0.2
